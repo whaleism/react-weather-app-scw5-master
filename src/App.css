@@ -1,0 +1,15 @@
+.App {
+  margin: 35px auto;
+  max-width: 450px;
+}
+
+.App footer {
+  font-size: 10px;
+  margin: 10px 0;
+  text-align: center;
+}
+
+.App footer a {
+  color: white;
+  text-decoration: none;
+}
