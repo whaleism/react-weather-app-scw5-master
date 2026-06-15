@@ -19,7 +19,7 @@ export default function App() {
           </a>
           , opened sourced on{" "}
           <a
-            href="https://github.com/whaleism/react-weather-app-scw5"
+            href="https://github.com/whaleism/react-weather-app-scw5-master"
             target="_blank"
             rel="noreferrer"
           >
@@ -27,7 +27,7 @@ export default function App() {
           </a>
           , and hosted by{" "}
           <a
-            href="https://glittery-llama-df5134.netlify.app/"
+            href="https://react-weather-app-master-five.vercel.app/"
             target="_blank"
             rel="noreferrer"
           >
