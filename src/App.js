@@ -31,7 +31,7 @@ export default function App() {
             target="_blank"
             rel="noreferrer"
           >
-            Netlify
+            Vercel
           </a>
         </footer>
       </div>
